@@ -1,0 +1,5 @@
+BASE_URL = "https://qa-desk.stand.praktikum-services.ru/"
+PROFILE_URL = "https://qa-desk.stand.praktikum-services.ru/profile"
+DEFAULT_USERNAME = "User"
+REGISTERED_EMAIL = "240126154740@test.ru"
+DEFAULT_PASSWORD = "123123Qw!"
